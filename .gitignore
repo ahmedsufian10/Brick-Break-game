@@ -1,0 +1,13 @@
+# Assembled output
+*.com
+*.obj
+*.bin
+*.lst
+
+# DOSBox
+dosbox_conf/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
